@@ -1,0 +1,45 @@
+.order-details-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.order-card {
+  width: 450px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.order-items {
+  margin-top: 10px;
+}
+
+.order-item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.total-row {
+  font-size: 18px;
+  margin-top: 15px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.back-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #6f4e37;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #553422;
+}

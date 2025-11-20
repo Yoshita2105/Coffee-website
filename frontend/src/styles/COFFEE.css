@@ -1,0 +1,702 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Coffee-container {
+  width: 1200px;
+  height: 850px;
+  background: #1c292d;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2em;
+  padding: 1.2em 2em;
+  width: 1200px;
+  margin: 50px auto; 
+  background-color: #0c1b1f;
+}
+
+/* Logo */
+.Coffee-logo img {
+  width: 100px;
+  height: auto;
+}
+
+/* Nav Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.3em;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 14px;
+  color: #ffffff;
+  font-weight: 300;
+  font-family: "Montserrat";
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Right Section*/
+.Coffee-right-section {
+  display: flex;
+  align-items: center;
+  gap: 2em; 
+}
+
+/* Social Icons */
+.Coffee-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.Coffee-social-icons img {
+  width: 25px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.Coffee-social-icons img:hover {
+  transform: scale(1.1);
+}
+
+/* Auth Buttons */
+.Coffee-auth-buttons {
+  display: flex;
+  gap: 1em;
+}
+
+.Coffee-logout-btn {
+  padding: 8px 18px;
+  background-color: #b87333;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 15px;
+}
+
+.Coffee-logout-btn:hover {
+  background-color: #8b5a2b;
+}
+
+
+/* Common button styling */
+.Coffee-login-btn,
+.Coffee-signup-btn {
+  background-color: transparent;
+  border: 1px solid #c99b67;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+/* Hover effects */
+.Coffee-login-btn:hover,
+.Coffee-signup-btn:hover {
+  background-color: #c99b67;
+  color: #0c1b1f;
+  transform: scale(1.05);
+}
+
+.Coffee-signup-btn {
+  background-color: #0c1b1f;
+  color: white;
+}
+
+.Coffee-signup-btn:hover {
+  background-color: transparent;
+  color: #ffffff;
+}
+
+/* coffee hero */
+.Coffee-hero {
+  position: absolute;
+  left: 0;
+  width: 900px;
+  height: 500px;
+}
+
+.Coffee-hero img{
+  width:1100px;
+}
+
+.Coffee-hero1 {
+  position: absolute;
+  width: 450px;
+  height: 300px;
+  bottom: 100px;
+  left: 85%;
+  top:30%;
+  transform: translateX(-50%);
+  color: white;
+}
+
+.title {
+  font-size: 120px;
+  color: #f9e5c8;
+  line-height: 100px;
+  font-weight: 800;
+  font-family: "Inter";
+  letter-spacing: -5px;
+
+}
+
+.Coffee-hero1 span {
+  font-size: 90px;
+  color: #f9e5c8;
+  font-weight: 800;
+  font-family: "Inter";
+}
+
+.coffee-hero1 p {
+  width: 610px;
+  height: auto;
+  font-size: 14px;
+  color: #ffffff;
+  font-weight: 400;
+  font-style: italic;
+  font-family: "Montserrat";
+}
+
+.Coffee-hero2 img {
+  position: absolute;
+  height: 520px;
+  width: 4px;
+  top: 200px;
+  right: 50px;
+}
+
+/* Part 2 – Promotions Section */
+
+.promotion-container {
+  width: 1200px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #0C1B1F;
+  position: relative;
+  margin-top: 700px;
+}
+
+.promotion-heading {
+  background-color: #0C1B1F;
+  padding: 20px;
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promotion-heading h1 {
+  font-size: 60px;
+  color: #f9e5c8;
+  font-family: "Inter";
+  font-weight: 100;
+  text-align: center;
+}
+
+.promotion-section {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promotion-rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  background-color: #F9E5C8;
+  z-index: 0;
+}
+
+.promotion-images {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  width: 100%;
+  top: 40px;
+  z-index: 1;
+}
+
+.promotion-images img {
+  width: 350px;
+  height: 350px;
+  padding-bottom: 20px;
+}
+
+/* Part 3 – Premium Coffee Section */
+
+.premium-container {
+  position: relative;
+  background-color: #1c292d;
+  width: 1200px;
+  height: 930px;
+}
+
+.premium_top_content {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  width: 1200px;
+  height: 120px;
+  color: white;
+}
+
+.premium_top_left_content,
+.premium_top_center_content,
+.premium_top_right_content {
+  position: absolute;
+  width: 300px;
+  height: 130px;
+  text-align: center;
+}
+
+.premium_top_left_content {
+  top: 0;
+  left: 20px;
+}
+
+.premium_top_center_content {
+  top: 0;
+  left: 440px;
+}
+
+.premium_top_right_content {
+  top: 0;
+  left: 860px;
+}
+
+.premium_top_left_content h2,
+.premium_top_center_content h2,
+.premium_top_right_content h2 {
+  font-size: 24px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Montserrat';
+}
+
+.premium_top_left_content p,
+.premium_top_center_content p,
+.premium_top_right_content p {
+  width: 300px;
+  font-size: 18px;
+  font-weight: 100;
+  position: absolute;
+  font-family: 'Montserrat';
+  top: 50px;
+  left: 0;
+}
+
+.premium-coffee-text {
+  background-color: #0b1820;
+  color: #edddc1;
+  padding: 40px 20px;
+  width: 700px;
+  height: 350px;
+  align-items: right;
+  position: absolute;
+  padding-left: 80px;
+  z-index: 1;
+  top: 450px;
+}
+
+.premium-coffee-text h1 {
+  font-size: 60px;
+  color: #f3e4c8;
+  font-weight: bold;
+  font-family: "Inter";
+  position: absolute;
+  left:30%;
+  text-transform: uppercase;
+}
+
+.premium-coffee-text h1 span {
+  font-size: 70px;
+  color: #f3e4c8;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+  .premium-coffee-text p{
+  position: absolute;
+  left:30%;
+  top:60%;
+  }
+
+
+.premium-coffee-image {
+  width: 450px;
+  height: 540px;
+  top: 340px;
+  left: 680px;
+  position: absolute;
+}
+
+/* Part 4 – Matcha Latte Section */
+
+.matcha-Latte-main-container {
+  width: 1200px;
+  position: relative;
+  background-color: #1c292d;
+  height: 700px;
+  
+}
+
+.matcha-Latte-left-container {
+  position: absolute;
+  z-index: 2;
+  background-image: url('../assets/MATCHA-LATTE.png');
+  background-size: cover;
+  background-position: center;
+  width: 1000px;
+  height: 550px;
+  margin-top: 20px;
+  left: 0;
+}
+
+.matcha-Latte-left-container h1 {
+  position: absolute;
+  top: 20%;
+  left: 30px;
+  width: 400px;
+  z-index: 3;
+  color: #F9E5C8;
+  font-size: 4rem;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+}
+
+.matcha-Latte-left-container h1 span {
+  color: #F9E5C8;
+  font-size: 50px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+}
+
+.matcha-Latte-left-container p {
+  color: #FFFFFF;
+  font-style: italic;
+  font-size: 14px;
+  font-family: "Montserrat";
+  width: 400px;
+  position: absolute;
+  top: 50%;
+  left: 30px;
+  z-index: 3;
+  font-weight: 100;
+  line-height: 1.4;
+}
+
+.matcha-Latte-right-container {
+  background: #f9e5c8;
+  width: 900px;
+  height: 600px;
+  position: absolute;
+  left: 300px;
+  top: 0px;
+  z-index: 1;
+}
+
+/* Part 5 – Sweet Moments Section */
+
+.Sweet-Momoments-main-container {
+  width: 1200px;
+  position: relative;
+  background-color: #1c292d;
+  height: 650px;
+}
+
+.Sweet-Momoments-left-container {
+  position: relative;
+  background-color: #f9e5c8;
+  z-index: 1;
+  top: 30px;
+  left: 20px;
+  width: 550px;
+  height: 500px;
+}
+
+.Sweet-Momoments-left-container img {
+  width: 500px;
+  height: 550px;
+  position: absolute;
+  top: -30px;
+  left: 0;
+  z-index: 2;
+}
+
+.Sweet-Momoments-right-container {
+  background-color: #0c1b1f;
+  position: absolute;
+  top: 100px;
+  left: 550px;
+  width: 650px;
+  height: 400px;
+}
+
+.Sweet-Momoments-detail {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+}
+
+.Sweet-Momoments-detail h1 {
+  color: #F9E5C8;
+  font-size: 60px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+  line-height: 1;
+}
+
+.Sweet-Momoments-detail h1 span {
+  color: #F9E5C8;
+  font-size: 80px;
+  font-weight: 100;
+  font-family: "Inter", sans-serif;
+}
+
+.Sweet-Momoments-detail p {
+  color: #FFFFFF;
+  font-style: italic;
+  font-size: 14px;
+  font-family: "Montserrat";
+  width: 450px;
+  font-weight: 100;
+  line-height: 1.4;
+}
+
+/* Part 6 – Weekend Discount Section */
+
+.Weekend-Discount-main-container {
+  width: 1200px;
+  position: relative;
+  background-color: #1c292d;
+  height: 600px;
+}
+
+.Weekend-Discount-detail {
+  width: 1100px;
+  height: 350px;
+  top: 100px;
+  left: 0;
+  position: absolute;
+  background-color: #0b1518;
+  color: white;
+  align-content: center;
+}
+
+.Weekend-Discount-detail h1 {
+  font-size: 60px;
+  line-height: 70px;
+  color: #f9e5c8;
+  font-weight: bold;
+  font-family: "Inter";
+  position: absolute;
+  left: 140px;
+  top: 30px;
+}
+
+.Weekend-Discount-detail p {
+  width: 400px;
+  position: absolute;
+  top: 190px;
+  left: 100px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ffffff;
+  font-family: "Inter";
+  text-align: justify;
+}
+
+.Weekend-Discount-right-container {
+  width: 400px;
+  height: 500px;
+  background-color: #f9e5c8;
+  z-index: 2;
+  position: absolute;
+  top: 50px;
+  left: 700px;
+}
+
+.Weekend-Discount-right-container img {
+  height: 550px;
+  position: absolute;
+  left:40px;
+  top: -25px;
+}
+
+/* Part 7 – Coffee Menu Section */
+
+.coffees-container {
+  position: relative;
+  width: 1200px;
+  background-color: #1c292d;
+  height: 800px;
+}
+
+.coffee-image-wrapper img {
+  width: 600px;
+  height: 700px;
+  z-index: 0;
+  position: absolute;
+  top: 100px;
+}
+
+.coffee-content {
+  position: absolute;
+  width: 700px;
+  height: 600px;
+  background-color: #0c1b1f;
+  left: 500px;
+  top: 150px;
+}
+
+.coffee-content-inner {
+  position: absolute;
+  left: 80px;
+  top: 40px;
+  padding-top: 60px;
+  padding-left: 15px;
+  border-left: 4px solid #84674a;
+  width: 580px;
+  height: 500px;
+}
+
+.coffee-content h1 {
+  font-size: 50px;
+  line-height: 60px;
+  margin-bottom: 20px;
+  color: #84674a;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+.coffee-menu-item span {
+  font-size: 28px;
+  color: #7c674d;
+  font-weight: bold;
+  margin-top: 20px;
+  font-family: "Inter";
+  text-align: right;
+}
+
+.coffee-menu-item p {
+  width: 500px;
+  height: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #84674a;
+  font-weight: 400;
+  font-family: "Roboto";
+}
+
+/* Part 8 – Special Coffee Section */
+
+.coffee-coffee-container {
+  width: 1200px;
+  height: 1000px;
+  border-bottom: 30px solid #0c1b1f;
+  position: relative;
+  background-color: #1c292d;
+}
+
+.menu-text {
+  position: absolute;
+  width: 700px;
+  top: 150px;
+  height: 400px;
+  z-index: 1;
+  background-color: #f9e5c8;
+}
+
+.main {
+  width: 600px;
+  height: 350px;
+  padding-left: 40px;
+  margin-top: 10px;
+  padding-top: 30px;
+  padding-right: 20px;
+  border-right: 4px solid #84674a;
+}
+
+.menu-text h2 {
+  font-size: 50px;
+  line-height: 60px;
+  margin-bottom: 20px;
+  color: #84674a;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+.menu-text p1 {
+  width: 400px;
+  height: auto;
+  font-size: 14px;
+  color: #84674a;
+  font-weight: 400;
+  text-align: justify;
+  font-family: "Roboto";
+}
+
+.menu-text .item {
+  font-size: 28px;
+  color: #7c674d;
+  font-weight: bold;
+  font-family: "Helvetica Neue";
+  left: 0;
+}
+
+.menu-image img {
+  position: absolute;
+  left: 650px;
+  top: 20px;
+  z-index: 0;
+  width: 550px;
+}
+
+.logo {
+  position: absolute;
+  top: 800px;
+  left: 500px;
+}

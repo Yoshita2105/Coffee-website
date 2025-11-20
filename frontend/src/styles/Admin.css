@@ -1,0 +1,260 @@
+/* Admin.css */
+
+/* General styles for the admin container */
+.admin-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color:#0c1b1f;
+}
+
+.admin-title {
+  color:white;
+  margin-bottom: 20px;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.tab-btn.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.admin-search {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 200px;
+}
+
+.admin-section {
+  margin-top: 20px;
+  position: relative;
+}
+
+.admin-section h2 {
+  margin-bottom: 15px;
+  color:white;
+}
+
+.admin-section input,
+.admin-section textarea {
+  display: inline;
+  width: 100%;
+  max-width: 200px;
+  margin-bottom: 12px;
+  margin-left: 5px;
+  padding: 12px 14px;
+
+  border: 1px solid #d4c4b7;   /* soft latte border */
+  border-radius: 8px;
+  background: #faf6f2;         /* light coffee background */
+
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.admin-section textarea{
+    position: absolute;
+    top:50px;
+    height: 46px;
+}
+
+/* Focus Style */
+.admin-section input:focus,
+.admin-section textarea:focus {
+  border-color: #8b5e34;        /* dark coffee */
+  background: #fff;
+  box-shadow: 0 0 5px rgba(139, 94, 52, 0.3);
+  outline: none;
+}
+
+
+.admin-section button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  margin-left: 3px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.admin-section .button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  margin-left: 280px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.admin-section .save {
+  padding: 10px 20px;
+  background-color:  #28a745;
+  color: white;
+  border: none;
+ margin-left: 320px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.admin-section button:hover {
+  background-color: #218838;
+}
+
+/* Card grid: 3 cards per row */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 3 cards per row */
+  gap: 20px; /* Space between cards */
+  margin-top: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: left;
+    background: linear-gradient(135deg, #F7EEDB, #EADBC8);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #666;
+}
+
+
+
+.card-actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.card-actions button:first-child {
+  background-color: #28a745;
+  color: white;
+  
+}
+
+.card-actions button:last-child {
+  background-color: #28a745;
+  color: white;
+}
+
+.card-actions button:hover {
+  opacity: 0.8;
+}
+
+.admin-select {
+  width: 100%;
+  max-width: 200px;
+  padding: 12px 14px;
+  border: 1px solid #d4c4b7;
+  border-radius: 8px;
+  background: #faf6f2;
+  font-size: 15px;
+  margin-bottom: 12px;
+  margin-left:5px ;
+  transition: 0.2s ease-in-out;
+}
+
+.admin-select:focus {
+  border-color: #8b5e34;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(139, 94, 52, 0.3);
+  outline: none;
+}
+
+
+/* Responsive design: Adjust to 2 cards per row on medium screens, 1 on small screens */
+@media (max-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Order card */
+.order-card {
+  background: #fffaf3;
+  border: 1px solid #edd9c1;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+/* status badge small */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* color variants */
+.status-pending { background: #fff3cd; color: #856404; }
+.status-paid { background: #e6f9ec; color: #155724; }
+.status-processing { background: #e8f0ff; color: #0b5394; }
+.status-dispatched { background: #efe6ff; color: #5a2d91; }
+.status-delivered { background: #e6fff2; color: #155724; }
+.status-cancelled { background: #ffe6e6; color: #7a1b1b; }
+
+/* Orders page item style */
+.order-item {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-bottom:8px;
+}
+.order-item img { width:60px; height:60px; object-fit:cover; border-radius:6px; }
